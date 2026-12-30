@@ -4,6 +4,12 @@
        width="760">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cognitive-agents-uc3m/.github/main/profile/uc3m.png"
+       alt="Logotipo de la Universidad Carlos III de Madrid"
+       width="240">
+</p>
+
 # Agentes cognitivos para una educación accesible e inclusiva en el aula universitaria
 
 Herramientas de código abierto para que un estudiante ciego siga la clase al mismo tiempo que sus compañeros. Cuando el docente dice «esto de aquí» y señala la diapositiva o la pizarra, la aplicación envía al estudiante una aclaración breve de a qué se refiere, que lee en su línea braille junto a sus apuntes.
